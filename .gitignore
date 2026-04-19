@@ -58,4 +58,4 @@ my-movie/
 *.mov
 
 # Large generated ML artifact
-backend/similarity.pkl
+# backend/similarity.pkl (tracked via Git LFS when needed)
