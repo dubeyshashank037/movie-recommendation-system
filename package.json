@@ -1,0 +1,11 @@
+{
+  "name": "movie-recommender-system-tmdb-dataset-main",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend/cineflex-react run dev",
+    "dev:frontend": "npm --prefix frontend/cineflex-react run dev",
+    "build": "npm --prefix frontend/cineflex-react run build",
+    "preview": "npm --prefix frontend/cineflex-react run preview",
+    "start:backend": "python backend/ml_api.py"
+  }
+}
